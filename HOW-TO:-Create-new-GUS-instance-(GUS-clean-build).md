@@ -1,7 +1,7 @@
 ## Create a GUS working environment
 
 * create `gus_home/config` & `project_home` directories
-* checkout GUS dependencies into the `project_home` directory (e.g., `GusAppFramework` as `GUS`, `install`, `GusSchema`, `CBIL`) into `project_home` (use NIAGADS for & `niagads` branch when present)
+* checkout GUS dependencies into the `project_home` directory (e.g., `GusAppFramework` as `GUS`, `install`, `GusSchema`, `CBIL`) into `project_home` **(use NIAGADS fork & `niagads` branch when present)**
 * checkout `GenomicsDBData` into the `project_home` directory, making sure to switch to the appropriate branch for your website
 * create and source a `setup.bash` or `env.bash` file in the base working directory (one directory above `gus_home` / `project_home`) that at a minimum does the following: `source project_home/install/bin/gusEnv.bash`
 
