@@ -60,3 +60,5 @@ installNiagadsSchema --createSchema
 ```
 installCBILSchema --createSchema
 ```
+
+## Alter GUS schema 
