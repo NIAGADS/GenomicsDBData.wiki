@@ -8,6 +8,7 @@
 ## Get database driver
 * obtain the JDBC PostgreSQL driver from the [web](https://jdbc.postgresql.org/download.html) or from within the [GenomicsDBData/Load/lib/java/db_driver](https://github.com/NIAGADS/GenomicsDBData/tree/master/Load/lib/java/db_driver) directory. Make sure you are fetching from the correct branch of the `GenomicsDBData` project for your website version.
 * save the driver to `$GUS_HOME/lib/java/db_driver`; you will need to create the `lib/java/db_driver` sub-directories.
+* get an [Oracle JDBC driver](https://www.oracle.com/database/technologies/appdev/jdbc-ucp-21-3-downloads.html) and place in same directory **REQUIRED BY INSTALL SCHEMA**
 
 ## Create database in psql
 
